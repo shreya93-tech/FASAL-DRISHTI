@@ -1,0 +1,100 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #fcfcf5;
+    transition: background-color 0.3s ease-in-out;
+}
+.dark body {
+    background-color: #1c1c1c;
+}
+.card {
+    background-color: white;
+    border-radius: 0.75rem;
+    border: 1px solid #f0f0e6;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+    transition: all 0.3s ease-in-out;
+}
+.dark .card {
+    background-color: #262626;
+    border-color: #3a3a3a;
+}
+.card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+.btn-primary {
+    background-image: linear-gradient(to right, #22c55e, #16a34a);
+    color: white;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    transition: all 0.3s;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+}
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 14px -3px rgba(22, 163, 74, 0.4);
+}
+
+/* Animation Styles */
+@keyframes slideInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideOutDown {
+    from { opacity: 1; transform: translateY(0); }
+    to { opacity: 0; transform: translateY(20px); }
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.section-container {
+    animation-duration: 0.5s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+.animate-slide-in-up { animation-name: slideInUp; }
+.animate-slide-out-down { animation-name: slideOutDown; }
+.animate-fade-in { 
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+.results-card {
+    opacity: 0; /* Start invisible */
+}
+
+.staggered-slide-in-up {
+    animation-name: slideInUp;
+    animation-duration: 0.5s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards; /* Stay visible after animation */
+}
+
+
+.soil-metric {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 5rem;
+}
+.soil-metric .value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #15803d;
+}
+.dark .soil-metric .value {
+     color: #4ade80;
+}
+.soil-metric .label {
+    font-size: 0.875rem;
+    color: #57534e;
+    margin-bottom: 0.5rem;
+}
+ .dark .soil-metric .label {
+    color: #a8a29e;
+}
+
+.recommendation-card {
+    border-top-width: 4px;
+}
